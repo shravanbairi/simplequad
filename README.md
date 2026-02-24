@@ -5,7 +5,7 @@ A fully functional quadruped robot simulation built from scratch in ROS 2 Humble
 ![SimpleQuad Robot](docs/images/robot_standing.png)
 <!-- Add screenshot after creating it -->
 
-## 🤖 Features
+## Features
 
 - ✅ **8 Degrees of Freedom** (2 per leg: shoulder + knee)
 - ✅ **Trot Gait Implementation** - Diagonal pair coordination
@@ -15,7 +15,7 @@ A fully functional quadruped robot simulation built from scratch in ROS 2 Humble
 - ✅ **Gazebo Physics** - Full physics simulation support
 - ✅ **Pure Python Control** - Easy to understand and modify
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Specifications](#specifications)
 - [Prerequisites](#prerequisites)
@@ -29,7 +29,7 @@ A fully functional quadruped robot simulation built from scratch in ROS 2 Humble
 
 ---
 
-## 📊 Specifications
+## Specifications
 
 ### Physical Properties
 
@@ -60,7 +60,7 @@ A fully functional quadruped robot simulation built from scratch in ROS 2 Humble
 
 ---
 
-## 🔧 Prerequisites
+## Prerequisites
 
 - **OS:** Ubuntu 22.04
 - **ROS 2:** Humble Hawksbill
@@ -69,7 +69,7 @@ A fully functional quadruped robot simulation built from scratch in ROS 2 Humble
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### 1. Install ROS 2 Humble
 
@@ -103,7 +103,7 @@ source install/setup.bash
 
 ---
 
-## 🎮 Usage
+##Usage
 
 ### Basic Visualization (RViz)
 
@@ -179,7 +179,7 @@ ros2 launch simplequad gazebo.launch.py
 
 ---
 
-## 🏗️ Robot Architecture
+## Robot Architecture
 
 ### URDF Structure
 ```
@@ -221,7 +221,7 @@ simplequad/
 
 ---
 
-## 🎛️ Control Scripts
+## Control Scripts
 
 ### 1. `stand_pose.py`
 
@@ -266,7 +266,7 @@ Real-time keyboard control with speed and turning.
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 ### Trot Gait Explained
 
@@ -307,7 +307,7 @@ def get_leg_angles(phase):
 
 ---
 
-## 🎯 Key Design Decisions
+## Key Design Decisions
 
 ### Why 2-DoF Instead of 3-DoF?
 
@@ -332,7 +332,7 @@ def get_leg_angles(phase):
 
 ---
 
-## 📈 Future Improvements
+## Future Improvements
 
 ### Short Term
 - [ ] Add IMU sensor for balance feedback
@@ -354,7 +354,7 @@ def get_leg_angles(phase):
 
 ---
 
-## 🎓 Learning Resources
+## Learning Resources
 
 This project demonstrates:
 - Multi-DoF robot design
@@ -372,7 +372,7 @@ This project demonstrates:
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to:
 - Report bugs
@@ -391,13 +391,12 @@ MIT License - feel free to use for learning and projects!
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- Email: your.email@example.com
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
+- GitHub: [@shravanbairi](https://github.com/YOUR_USERNAME)
+- Email: shravannetha1331@gmail.com
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - ROS 2 community and documentation
 - Inspired by Boston Dynamics Spot
@@ -405,10 +404,10 @@ MIT License - feel free to use for learning and projects!
 
 ---
 
-## 📸 Gallery
+## Gallery
 
 ### Walking Gait
-![Trot Gait](docs/images/robot_walking.png)
+![Trot Gait](docs/images/robot_walking.webm)
 
 ### Keyboard Control
 ![Teleop Control](docs/images/teleop_terminal.png)
@@ -416,7 +415,7 @@ MIT License - feel free to use for learning and projects!
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Robot doesn't appear in RViz
 - Make sure to add "RobotModel" display
@@ -435,6 +434,4 @@ MIT License - feel free to use for learning and projects!
 
 ---
 
-**Built with ❤️ and ROS 2**
-
-🤖 SimpleQuad - Making Legged Robotics Accessible
+ 
