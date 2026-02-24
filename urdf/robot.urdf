@@ -1,0 +1,248 @@
+<?xml version="1.0"?>
+<robot name="simplequad">
+  
+  <!-- ============= BODY ============= -->
+  <link name="body">
+    <visual>
+      <geometry>
+        <box size="0.3 0.2 0.1"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <!-- ============= FRONT LEFT LEG ============= -->
+  <link name="front_left_upper">
+    <visual>
+      <origin xyz="0 0 -0.075" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.02" length="0.15"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="front_left_shoulder" type="revolute">
+    <parent link="body"/>
+    <child link="front_left_upper"/>
+    <origin xyz="0.1 0.1 -0.05" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.57" upper="1.57" effort="10" velocity="5"/>
+  </joint>
+  
+  <link name="front_left_lower">
+    <visual>
+      <origin xyz="0 0 -0.075" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.015" length="0.15"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="front_left_knee" type="revolute">
+    <parent link="front_left_upper"/>
+    <child link="front_left_lower"/>
+    <origin xyz="0 0 -0.15" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0" upper="2.8" effort="10" velocity="5"/>
+  </joint>
+  
+  <link name="front_left_foot">
+    <visual>
+      <geometry>
+        <sphere radius="0.02"/>
+      </geometry>
+      <material name="white">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="front_left_foot_joint" type="fixed">
+    <parent link="front_left_lower"/>
+    <child link="front_left_foot"/>
+    <origin xyz="0 0 -0.15" rpy="0 0 0"/>
+  </joint>
+  
+  <!-- ============= FRONT RIGHT LEG ============= -->
+  <link name="front_right_upper">
+    <visual>
+      <origin xyz="0 0 -0.075" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.02" length="0.15"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="front_right_shoulder" type="revolute">
+    <parent link="body"/>
+    <child link="front_right_upper"/>
+    <origin xyz="0.1 -0.1 -0.05" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.57" upper="1.57" effort="10" velocity="5"/>
+  </joint>
+  
+  <link name="front_right_lower">
+    <visual>
+      <origin xyz="0 0 -0.075" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.015" length="0.15"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="front_right_knee" type="revolute">
+    <parent link="front_right_upper"/>
+    <child link="front_right_lower"/>
+    <origin xyz="0 0 -0.15" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0" upper="2.8" effort="10" velocity="5"/>
+  </joint>
+  
+  <link name="front_right_foot">
+    <visual>
+      <geometry>
+        <sphere radius="0.02"/>
+      </geometry>
+      <material name="white">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="front_right_foot_joint" type="fixed">
+    <parent link="front_right_lower"/>
+    <child link="front_right_foot"/>
+    <origin xyz="0 0 -0.15" rpy="0 0 0"/>
+  </joint>
+  
+  <!-- ============= BACK LEFT LEG ============= -->
+  <link name="back_left_upper">
+    <visual>
+      <origin xyz="0 0 -0.075" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.02" length="0.15"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="back_left_shoulder" type="revolute">
+    <parent link="body"/>
+    <child link="back_left_upper"/>
+    <origin xyz="-0.1 0.1 -0.05" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.57" upper="1.57" effort="10" velocity="5"/>
+  </joint>
+  
+  <link name="back_left_lower">
+    <visual>
+      <origin xyz="0 0 -0.075" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.015" length="0.15"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="back_left_knee" type="revolute">
+    <parent link="back_left_upper"/>
+    <child link="back_left_lower"/>
+    <origin xyz="0 0 -0.15" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0" upper="2.8" effort="10" velocity="5"/>
+  </joint>
+  
+  <link name="back_left_foot">
+    <visual>
+      <geometry>
+        <sphere radius="0.02"/>
+      </geometry>
+      <material name="white">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="back_left_foot_joint" type="fixed">
+    <parent link="back_left_lower"/>
+    <child link="back_left_foot"/>
+    <origin xyz="0 0 -0.15" rpy="0 0 0"/>
+  </joint>
+  
+  <!-- ============= BACK RIGHT LEG ============= -->
+  <link name="back_right_upper">
+    <visual>
+      <origin xyz="0 0 -0.075" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.02" length="0.15"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="back_right_shoulder" type="revolute">
+    <parent link="body"/>
+    <child link="back_right_upper"/>
+    <origin xyz="-0.1 -0.1 -0.05" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.57" upper="1.57" effort="10" velocity="5"/>
+  </joint>
+  
+  <link name="back_right_lower">
+    <visual>
+      <origin xyz="0 0 -0.075" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.015" length="0.15"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="back_right_knee" type="revolute">
+    <parent link="back_right_upper"/>
+    <child link="back_right_lower"/>
+    <origin xyz="0 0 -0.15" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0" upper="2.8" effort="10" velocity="5"/>
+  </joint>
+  
+  <link name="back_right_foot">
+    <visual>
+      <geometry>
+        <sphere radius="0.02"/>
+      </geometry>
+      <material name="white">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+  </link>
+  
+  <joint name="back_right_foot_joint" type="fixed">
+    <parent link="back_right_lower"/>
+    <child link="back_right_foot"/>
+    <origin xyz="0 0 -0.15" rpy="0 0 0"/>
+  </joint>
+  
+</robot>
